@@ -1,6 +1,6 @@
 print('-' * 15, 'IMC - Índice de Massa Corporal', '-' * 15)
 
-for pessoa in range(3):
+for pessoa in range(7):
     nome = input('Nome: ')
     idade = int(input('Idade: '))
 
